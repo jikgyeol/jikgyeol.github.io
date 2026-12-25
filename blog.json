@@ -1,5 +1,29 @@
 [
  {
+  "id": "224530532066",
+  "title": "논픽션 리딩 교재 추천, 지식 글을 영어로 읽는 책 3권",
+  "cat": "교재·문제집",
+  "link": "https://blog.naver.com/pageandpencil/224530532066",
+  "desc": "영어책은 꾸준히 읽는데 동물, 날씨, 우주 이야기만 나오면 갑자기 막히는 아이가 있습니다.",
+  "img": "img/blog/224530532066.png"
+ },
+ {
+  "id": "224530364282",
+  "title": "징글벨 가사 뜻, one-horse open sleigh는 어떤 썰매일까",
+  "cat": "영어 파고들기",
+  "link": "https://blog.naver.com/pageandpencil/224530364282",
+  "desc": "크리스마스인 오늘 한 번쯤은 듣게 되는 노래가 징글벨이죠.",
+  "img": "img/blog/224530364282.png"
+ },
+ {
+  "id": "224530194350",
+  "title": "샘마루도서관 영어책 빌리기, 기업도시에서 원서 찾는 법",
+  "cat": "직결영어 이야기",
+  "link": "https://blog.naver.com/pageandpencil/224530194350",
+  "desc": "겨울방학이 다가오면 아이에게 읽힐 영어책을 살지, 빌릴지 고민이 됩니다.",
+  "img": "img/blog/224530194350.png"
+ },
+ {
   "id": "224529465007",
   "title": "크리스마스 선물 원서, 오 헨리 단편을 중학생과 영어로 읽기",
   "cat": "원서 이야기",
@@ -14,29 +38,5 @@
   "link": "https://blog.naver.com/pageandpencil/224529211759",
   "desc": "겨울방학이 되면 집에서 아이에게 영어책을 소리 내어 읽게 해 보려는 부모님이 많으세요.",
   "img": "img/blog/224529211759.png"
- },
- {
-  "id": "224528968289",
-  "title": "섬강중 1학년 영어 4과 단어와 문법, 동명사와 be going to",
-  "cat": "섬강중 교과서 영어",
-  "link": "https://blog.naver.com/pageandpencil/224528968289",
-  "desc": "섬강중 1학년 영어 교과서를 한 과씩 미리 보는 네 번째 글입니다.",
-  "img": "img/blog/224528968289.png"
- },
- {
-  "id": "224528467761",
-  "title": "원서 워크북과 리딩 다이어리, 다 읽은 뒤 무엇을 쓰면 좋을까",
-  "cat": "교재·문제집",
-  "link": "https://blog.naver.com/pageandpencil/224528467761",
-  "desc": "원서를 한 권 끝내고 나면 그다음에 무엇을 시켜야 할지 고민되시죠.",
-  "img": "img/blog/224528467761.png"
- },
- {
-  "id": "224528452622",
-  "title": "keep track of 뜻, 71년째 산타를 쫓는 NORAD 뉴스",
-  "cat": "세계 뉴스 속 영어",
-  "link": "https://blog.naver.com/pageandpencil/224528452622",
-  "desc": "내일은 크리스마스이브입니다.",
-  "img": "img/blog/224528452622.png"
  }
 ]
