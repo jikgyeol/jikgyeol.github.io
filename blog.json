@@ -1,5 +1,29 @@
 [
  {
+  "id": "224539439802",
+  "title": "Nate the Great 다음 원서, Cam Jansen과 탐정 챕터북",
+  "cat": "원서 이야기",
+  "link": "https://blog.naver.com/pageandpencil/224539439802",
+  "desc": "Nate the Great를 재미있게 읽은 아이에게 다음 책을 골라 주려고 하면 고민이 생기죠.",
+  "img": "img/blog/224539439802.png"
+ },
+ {
+  "id": "224539261899",
+  "title": "올드 랭 사인 뜻, 새해에 부르는 Auld Lang Syne 가사 영어",
+  "cat": "영어 파고들기",
+  "link": "https://blog.naver.com/pageandpencil/224539261899",
+  "desc": "새해가 되는 순간 영어권 사람들이 손을 잡고 함께 부르는 노래가 있어요.",
+  "img": "img/blog/224539261899.png"
+ },
+ {
+  "id": "224539141315",
+  "title": "중2 영단어장 추천, 워드마스터 실력과 뜯어먹는 필수, 어휘끝 고난도",
+  "cat": "교재·문제집",
+  "link": "https://blog.naver.com/pageandpencil/224539141315",
+  "desc": "중1 때 단어장 한 권을 끝낸 아이라면 겨울방학에 다음 단어장을 고르게 됩니다.",
+  "img": "img/blog/224539141315.png"
+ },
+ {
   "id": "224538225606",
   "title": "와일드 로봇 원서, 영화를 먼저 본 아이에게 권하는 첫 영어 소설",
   "cat": "원서 이야기",
@@ -14,29 +38,5 @@
   "link": "https://blog.naver.com/pageandpencil/224537981319",
   "desc": "오늘은 2026년의 마지막 날입니다.",
   "img": "img/blog/224537981319.png"
- },
- {
-  "id": "224537825034",
-  "title": "중1 영어 동아 윤정미 5과 단어와 문법, 비교급과 최상급",
-  "cat": "섬강중 교과서 영어",
-  "link": "https://blog.naver.com/pageandpencil/224537825034",
-  "desc": "섬강중 1학년 영어 교과서를 한 과씩 미리 보는 다섯 번째 글입니다.",
-  "img": "img/blog/224537825034.png"
- },
- {
-  "id": "224536866039",
-  "title": "초등 영어 말하기 교재 추천, Let's Go와 Everybody Up",
-  "cat": "교재·문제집",
-  "link": "https://blog.naver.com/pageandpencil/224536866039",
-  "desc": "겨울방학에 집에서 영어 말하기를 시작해 보고 싶은데 어떤 교재가 좋을지 고민되시죠.",
-  "img": "img/blog/224536866039.png"
- },
- {
-  "id": "224536591213",
-  "title": "agency 뜻, 메리엄웹스터 올해의 단어로 배우는 스스로 해내는 힘",
-  "cat": "세계 뉴스 속 영어",
-  "link": "https://blog.naver.com/pageandpencil/224536591213",
-  "desc": "미국 사전 출판사 메리엄웹스터가 2026년 올해의 단어로 agency를 골랐어요.",
-  "img": "img/blog/224536591213.png"
  }
 ]
